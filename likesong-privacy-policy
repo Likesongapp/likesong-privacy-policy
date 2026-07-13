@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Likesong - Privacy Policy</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial,Helvetica,sans-serif;
+    background:#0d061d;
+    color:white;
+    line-height:1.7;
+}
+
+.container{
+    max-width:900px;
+    margin:auto;
+    padding:50px 25px;
+}
+
+h1{
+    text-align:center;
+    color:#ff4fd8;
+    font-size:42px;
+}
+
+h2{
+    color:#7dd3ff;
+    margin-top:45px;
+}
+
+.card{
+    background:#1b1233;
+    border-radius:18px;
+    padding:30px;
+    margin-top:25px;
+    box-shadow:0 0 30px rgba(0,255,255,.08);
+}
+
+a{
+    color:#53d7ff;
+    text-decoration:none;
+}
+
+.footer{
+    text-align:center;
+    margin-top:60px;
+    opacity:.7;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Likesong Privacy Policy</h1>
+
+<div class="card">
+
+<p><strong>Last updated:</strong> July 2026</p>
+
+<p>
+Likesong respects your privacy and is committed to protecting your personal data.
+This Privacy Policy explains how we collect, use and protect your information when using the Likesong mobile application.
+</p>
+
+<h2>Information We Collect</h2>
+
+<ul>
+<li>Email address</li>
+<li>Username and profile information</li>
+<li>Profile picture (if uploaded)</li>
+<li>Club memberships</li>
+<li>Chat messages</li>
+<li>Music requests</li>
+<li>Posts and uploaded images</li>
+<li>App usage information required for providing the service</li>
+</ul>
+
+<h2>How We Use Your Information</h2>
+
+<ul>
+<li>Provide the Likesong service</li>
+<li>Authenticate users</li>
+<li>Display your profile</li>
+<li>Synchronize clubs and chats</li>
+<li>Improve app performance</li>
+<li>Provide customer support</li>
+</ul>
+
+<h2>Data Storage</h2>
+
+<p>
+Your data is securely stored using Supabase cloud infrastructure.
+Reasonable technical and organizational measures are used to protect your information.
+</p>
+
+<h2>Account Deletion</h2>
+
+<p>
+You may permanently delete your account directly inside the Likesong application.
+Deleting your account permanently removes your profile and associated personal data from our systems where applicable.
+</p>
+
+<h2>Third-Party Services</h2>
+
+<p>
+Likesong uses trusted third-party services including Supabase for authentication,
+database and storage services.
+</p>
+
+<h2>Contact</h2>
+
+<p>
+For privacy questions or requests, contact us at:
+</p>
+
+<p>
+<strong>
+<a href="mailto:likesong.support@gmail.com">
+likesong.support@gmail.com
+</a>
+</strong>
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>Ochrana osobních údajů (Čeština)</h2>
+
+<p>
+Aplikace Likesong respektuje vaše soukromí.
+Vaše osobní údaje používáme pouze za účelem poskytování funkcí aplikace.
+</p>
+
+<p>
+Shromažďujeme pouze údaje nezbytné pro provoz aplikace, například e-mail,
+uživatelské jméno, profilovou fotografii, příspěvky, chaty a hudební požadavky.
+</p>
+
+<p>
+Veškerá data jsou bezpečně ukládána prostřednictvím služby Supabase.
+</p>
+
+<p>
+Svůj účet můžete kdykoliv trvale odstranit přímo v aplikaci pomocí funkce
+<strong>Smazat účet</strong>.
+</p>
+
+<p>
+Máte-li jakékoli dotazy týkající se ochrany osobních údajů, kontaktujte nás na:
+</p>
+
+<p>
+<strong>
+<a href="mailto:likesong.support@gmail.com">
+likesong.support@gmail.com
+</a>
+</strong>
+</p>
+
+</div>
+
+<div class="footer">
+© 2026 Likesong
+</div>
+
+</div>
+
+</body>
+</html>
