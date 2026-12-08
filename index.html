@@ -1,176 +1,131 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Likesong - Privacy Policy</title>
-
-<style>
-body{
-    margin:0;
-    font-family:Arial,Helvetica,sans-serif;
-    background:#0d061d;
-    color:white;
-    line-height:1.7;
-}
-
-.container{
-    max-width:900px;
-    margin:auto;
-    padding:50px 25px;
-}
-
-h1{
-    text-align:center;
-    color:#ff4fd8;
-    font-size:42px;
-}
-
-h2{
-    color:#7dd3ff;
-    margin-top:45px;
-}
-
-.card{
-    background:#1b1233;
-    border-radius:18px;
-    padding:30px;
-    margin-top:25px;
-    box-shadow:0 0 30px rgba(0,255,255,.08);
-}
-
-a{
-    color:#53d7ff;
-    text-decoration:none;
-}
-
-.footer{
-    text-align:center;
-    margin-top:60px;
-    opacity:.7;
-}
-</style>
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="How LikeSong processes account information, messages, club activity and notification data, and how to request account deletion.">
+  <meta name="color-scheme" content="dark">
+  <title>LikeSong Privacy Policy</title>
+  <style>
+    * { box-sizing: border-box; }
+    html { background: #0d061d; }
+    body {
+      margin: 0;
+      background: #0d061d;
+      color: #f5f4fa;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      overflow-wrap: anywhere;
+    }
+    main {
+      width: min(100%, 56rem);
+      margin: 0 auto;
+      padding: 48px 24px 32px;
+    }
+    header { padding-bottom: 24px; }
+    h1 { margin: 0 0 12px; color: #ff91e5; font-size: 36px; line-height: 1.2; }
+    h2 { margin: 0 0 16px; color: #8bdfff; font-size: 23px; line-height: 1.35; }
+    h3 { margin: 24px 0 8px; font-size: 18px; line-height: 1.4; }
+    p { margin: 0 0 16px; }
+    section { padding: 28px 0; border-top: 1px solid #383046; }
+    ul { margin: 0 0 16px; padding-left: 24px; }
+    li + li { margin-top: 12px; }
+    a { color: #92e8ff; text-underline-offset: 4px; }
+    a:hover { color: #fff; }
+    a:focus-visible { outline: 3px solid #ff91e5; outline-offset: 4px; }
+    .updated { color: #c8c0d5; font-size: 15px; }
+    .deletion-link { font-weight: 700; }
+    footer { padding-top: 24px; border-top: 1px solid #383046; color: #c8c0d5; }
+    footer p:last-child, section p:last-child, section ul:last-child { margin-bottom: 0; }
+    @media (max-width: 480px) {
+      main { padding: 32px 18px 24px; }
+      h1 { font-size: 30px; }
+      h2 { font-size: 21px; }
+    }
+  </style>
 </head>
-
 <body>
+  <main>
+    <header>
+      <h1>LikeSong Privacy Policy</h1>
+      <p class="updated">Last updated: <time datetime="2026-12-08">8 December 2026</time></p>
+      <p>This policy explains how the LikeSong app processes your information to provide accounts, music and club features, communication, notifications and safety features.</p>
+    </header>
 
-<div class="container">
+    <section aria-labelledby="data-heading">
+      <h2 id="data-heading">1. Information we process and why</h2>
+      <ul>
+        <li><strong>Account information:</strong> your email address, account identifier, nickname and avatar, if uploaded. You may optionally provide your first name, last name, city and date of birth. This information supports authentication, account management and your profile.</li>
+        <li><strong>Communication and social data:</strong> club chat messages, private messages, friend requests, friendships and online / last active presence. We process these records to deliver messages, manage relationships and show user availability.</li>
+        <li><strong>Music and club activity:</strong> song suggestions, song votes, playlist interactions, club activity, club posts and uploaded images. These records support playlists, voting and content within clubs.</li>
+        <li><strong>Safety and moderation:</strong> blocks, reports, report reasons and details, references to reported users or content, and moderation status. We process these records to restrict unwanted interactions and support moderation.</li>
+        <li><strong>Notifications:</strong> push notification tokens, Firebase installation identifiers and technical app / device metadata used by Firebase SDKs. We use Firebase Cloud Messaging to deliver notifications. Notification payloads may contain limited contextual data such as a nickname or message preview.</li>
+      </ul>
+      <p>When you contact support, we process the information you provide to respond to your question or request.</p>
+    </section>
 
-<h1>Likesong Privacy Policy</h1>
+    <section aria-labelledby="providers-heading">
+      <h2 id="providers-heading">2. Service providers and visibility</h2>
+      <ul>
+        <li><strong>Supabase</strong> provides authentication, database and storage services.</li>
+        <li><strong>Google Firebase Cloud Messaging</strong> provides push notifications and processes the notification data described above.</li>
+      </ul>
+      <p>The app may also fetch fonts from Google-hosted font services when they are not available locally.</p>
+      <p>Your nickname, avatar and club content can be visible to other app users under the app's access rules. Private messages are made available to conversation participants under those rules and are processed by our backend to provide messaging.</p>
+    </section>
 
-<div class="card">
+    <section aria-labelledby="security-heading">
+      <h2 id="security-heading">3. Security</h2>
+      <p>Backend communication uses HTTPS and secure WebSocket connections. Messages are <strong>not end-to-end encrypted</strong>; transport encryption does not prevent the backend from processing message content.</p>
+      <p>If you enable biometric app lock, the app stores a per-user preference in local secure storage and uses your device's biometric authentication. LikeSong does not receive your fingerprint or face templates through this feature.</p>
+    </section>
 
-<p><strong>Last updated:</strong> July 2026</p>
+    <section aria-labelledby="location-heading">
+      <h2 id="location-heading">4. Location, advertising and analytics</h2>
+      <p>LikeSong does not collect precise device location. A city entered by you is optional profile information, not a location reading from your device.</p>
+      <p>The current app does not include advertising SDKs or analytics SDKs. Firebase's service-related identifier and technical metadata processing described above still applies.</p>
+    </section>
 
-<p>
-Likesong respects your privacy and is committed to protecting your personal data.
-This Privacy Policy explains how we collect, use and protect your information when using the Likesong mobile application.
-</p>
+    <section aria-labelledby="retention-heading">
+      <h2 id="retention-heading">5. Data retention and deletion</h2>
+      <p>We retain account-linked records as needed to provide the app's features. When account deletion is completed:</p>
+      <ul>
+        <li>Your profile and authentication account are deleted.</li>
+        <li>Friend requests and friendship records involving your account are deleted.</li>
+        <li>Private messages sent or received by your account and your club chat messages are deleted.</li>
+        <li>Your song votes, presence record and club posts are deleted.</li>
+        <li>Your push token registrations in our database and blocks involving your account are deleted.</li>
+        <li>Your account-owned avatar files are deleted. Club post images are deleted when ownership can be safely verified.</li>
+      </ul>
+      <p>Some content or records may remain:</p>
+      <ul>
+        <li><strong>Song suggestions</strong> may remain without association to your deleted account. Your user ID and avatar are removed, and the author is shown as <strong>Deleted user</strong>.</li>
+        <li><strong>Clubs</strong> may remain without the deleted user's ownership association.</li>
+        <li><strong>Moderation / report records</strong> may remain where necessary for safety, legal, security or operational reasons. Direct account identifiers in reporter and reported-user references are removed where implemented. This does not automatically anonymize all free-text report content.</li>
+        <li><strong>Legacy uploaded images</strong> whose ownership cannot be safely verified may not be automatically deleted. You can contact us about image-related deletion requests.</li>
+      </ul>
+      <p>Some data may be retained where necessary for safety, legal, security or operational reasons. We do not specify fixed retention periods for backups, logs, reports or provider systems. Removing push token registrations from our database does not guarantee that all Firebase-managed identifiers or records are erased.</p>
+    </section>
 
-<h2>Information We Collect</h2>
+    <section aria-labelledby="deletion-heading">
+      <h2 id="deletion-heading">6. How to delete your account</h2>
+      <h3>Delete in the app</h3>
+      <p>Open LikeSong, go to Profile / Settings, choose <strong>Delete account</strong> and confirm deletion.</p>
+      <h3>Delete without the app</h3>
+      <p>You can request account deletion without installing, signing in to or accessing the app. Visit our <a class="deletion-link" href="https://likesongapp.github.io/likesong-delete-account/">account deletion page</a> to send an email request to LikeSong Support.</p>
+      <p>For security, we may need to verify that the request comes from the account owner before completing deletion.</p>
+    </section>
 
-<ul>
-<li>Email address</li>
-<li>Username and profile information</li>
-<li>Profile picture (if uploaded)</li>
-<li>Club memberships</li>
-<li>Chat messages</li>
-<li>Music requests</li>
-<li>Posts and uploaded images</li>
-<li>App usage information required for providing the service</li>
-</ul>
+    <section aria-labelledby="contact-heading">
+      <h2 id="contact-heading">7. Your requests and contact</h2>
+      <p>Contact <strong>LikeSong Support</strong> at <a href="mailto:likesong.support@gmail.com">likesong.support@gmail.com</a> for privacy questions, account deletion, correction of account information or other data-related requests.</p>
+      <p>Optional profile information can also be updated through the app's profile editing controls. Please do not send your password or verification codes in a support email.</p>
+    </section>
 
-<h2>How We Use Your Information</h2>
-
-<ul>
-<li>Provide the Likesong service</li>
-<li>Authenticate users</li>
-<li>Display your profile</li>
-<li>Synchronize clubs and chats</li>
-<li>Improve app performance</li>
-<li>Provide customer support</li>
-</ul>
-
-<h2>Data Storage</h2>
-
-<p>
-Your data is securely stored using Supabase cloud infrastructure.
-Reasonable technical and organizational measures are used to protect your information.
-</p>
-
-<h2>Account Deletion</h2>
-
-<p>
-You may permanently delete your account directly inside the Likesong application.
-Deleting your account permanently removes your profile and associated personal data from our systems where applicable.
-</p>
-
-<h2>Third-Party Services</h2>
-
-<p>
-Likesong uses trusted third-party services including Supabase for authentication,
-database and storage services.
-</p>
-
-<h2>Contact</h2>
-
-<p>
-For privacy questions or requests, contact us at:
-</p>
-
-<p>
-<strong>
-<a href="mailto:likesong.support@gmail.com">
-likesong.support@gmail.com
-</a>
-</strong>
-</p>
-
-</div>
-
-<div class="card">
-
-<h2>Ochrana osobních údajů (Čeština)</h2>
-
-<p>
-Aplikace Likesong respektuje vaše soukromí.
-Vaše osobní údaje používáme pouze za účelem poskytování funkcí aplikace.
-</p>
-
-<p>
-Shromažďujeme pouze údaje nezbytné pro provoz aplikace, například e-mail,
-uživatelské jméno, profilovou fotografii, příspěvky, chaty a hudební požadavky.
-</p>
-
-<p>
-Veškerá data jsou bezpečně ukládána prostřednictvím služby Supabase.
-</p>
-
-<p>
-Svůj účet můžete kdykoliv trvale odstranit přímo v aplikaci pomocí funkce
-<strong>Smazat účet</strong>.
-</p>
-
-<p>
-Máte-li jakékoli dotazy týkající se ochrany osobních údajů, kontaktujte nás na:
-</p>
-
-<p>
-<strong>
-<a href="mailto:likesong.support@gmail.com">
-likesong.support@gmail.com
-</a>
-</strong>
-</p>
-
-</div>
-
-<div class="footer">
-© 2026 Likesong
-</div>
-
-</div>
-
+    <footer>
+      <p>LikeSong &middot; <a href="mailto:likesong.support@gmail.com">likesong.support@gmail.com</a></p>
+    </footer>
+  </main>
 </body>
 </html>
